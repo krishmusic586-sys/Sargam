@@ -1,0 +1,41 @@
+﻿*.iml
+.gradle/
+/local.properties
+local.properties
+/.idea/
+.idea/
+.DS_Store
+/build/
+build/
+/app/build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+.kotlin/
+
+# Keystores and signing credentials
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.key
+*.pem
+.env
+.env.*
+credentials*.json
+
+# Crash logs and temp notes
+crash_last.txt
+*.log
+
+# Audio and media files
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.opus

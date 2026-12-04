@@ -1,0 +1,56 @@
+{
+  "blockedNames": [
+    "Ranjan Echo",
+    "Echo Music",
+    "Bhakti Sagar",
+    "T-Series Bhakti Sagar",
+    "Wave Bhakti",
+    "Amritwani",
+    "Amritvani",
+    "Bhakti Song",
+    "Bhakti Bhajan",
+    "AI Music",
+    "AI Song",
+    "AI Cover",
+    "Suno",
+    "Suno AI",
+    "Udio",
+    "Udio AI",
+    "Lofi Factory",
+    "Lofi Music Factory",
+    "Slowed Reverb Hub",
+    "8D Music Vibes",
+    "Jukebox Music",
+    "Mega Jukebox",
+    "Superhit Bhajan"
+  ],
+  "blockedSuffixes": [
+    "echo",
+    " echo",
+    " ai",
+    "_ai",
+    "-ai",
+    " suno",
+    " udio",
+    " lofi factory",
+    " factory"
+  ],
+  "blockedPrefixes": [
+    "bhakti sagar",
+    "amritwani",
+    "amritvani",
+    "shree cassette",
+    "bhajan sagar",
+    "divine bhakti"
+  ],
+  "blockedPatterns": [
+    ".*\\becho\\b.*",
+    ".*\\bsuno(\\s*ai)?\\b.*",
+    ".*\\budio(\\s*ai)?\\b.*",
+    ".*\\blofi\\s*factory\\b.*",
+    ".*\\bbhakti\\s*sagar\\b.*",
+    ".*\\bamritwani\\b.*",
+    ".*\\bamritvani\\b.*",
+    ".*\\b(ai|a\\.i\\.)\\s*(cover|song|music|generated)\\b.*"
+  ]
+}

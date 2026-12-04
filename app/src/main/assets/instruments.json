@@ -1,0 +1,162 @@
+[
+  {
+    "id": "eguitar",
+    "name": "Electric Guitar",
+    "color1": "#1FBF3A",
+    "color2": "#17A02F",
+    "artists": ["Joe Satriani", "Steve Vai", "Jimi Hendrix", "Eric Clapton", "Mark Knopfler", "John Mayer"],
+    "queries": ["electric guitar solo", "electric guitar instrumental"]
+  },
+  {
+    "id": "sitar",
+    "name": "Sitar",
+    "color1": "#F28500",
+    "color2": "#E86A00",
+    "artists": ["Ravi Shankar", "Anoushka Shankar", "Nikhil Banerjee", "Shujaat Khan", "Vilayat Khan", "Purbayan Chatterjee"],
+    "queries": ["sitar instrumental", "sitar classical raga"]
+  },
+  {
+    "id": "tabla",
+    "name": "Tabla",
+    "color1": "#E91E63",
+    "color2": "#C2185B",
+    "artists": ["Zakir Hussain", "Anindo Chatterjee", "Swapan Chaudhuri", "Bickram Ghosh", "Trilok Gurtu"],
+    "queries": ["tabla solo", "tabla classical", "tabla beats"]
+  },
+  {
+    "id": "piano",
+    "name": "Piano",
+    "color1": "#32AEF0",
+    "color2": "#1E88E5",
+    "artists": ["Yiruma", "Ludovico Einaudi", "Joe Hisaishi", "Brian Crain"],
+    "queries": ["piano instrumental bollywood", "relaxing piano instrumental"]
+  },
+  {
+    "id": "bansuri",
+    "name": "Bansuri",
+    "color1": "#8E24AA",
+    "color2": "#6A1B9A",
+    "artists": ["Hariprasad Chaurasia", "Pannalal Ghosh", "Rakesh Chaurasia", "Pravin Godkhindi", "Ronu Majumdar"],
+    "queries": ["bansuri flute instrumental", "bansuri meditation flute"]
+  },
+  {
+    "id": "aguitar",
+    "name": "Acoustic Guitar",
+    "color1": "#F0A800",
+    "color2": "#E09100",
+    "artists": ["Tommy Emmanuel", "Andy McKee", "Sungha Jung", "Antoine Dufour"],
+    "queries": ["acoustic guitar fingerstyle", "acoustic guitar instrumental"]
+  },
+  {
+    "id": "sax",
+    "name": "Saxophone",
+    "color1": "#2438B0",
+    "color2": "#1A2A8C",
+    "artists": ["Kenny G", "Kadri Gopalnath", "John Coltrane", "Candy Dulfer"],
+    "queries": ["saxophone instrumental", "smooth jazz saxophone"]
+  },
+  {
+    "id": "harmonium",
+    "name": "Harmonium",
+    "color1": "#EA3323",
+    "color2": "#C62828",
+    "artists": [],
+    "queries": ["harmonium instrumental", "harmonium classical", "harmonium bhajan instrumental"]
+  },
+  {
+    "id": "violin",
+    "name": "Violin",
+    "color1": "#00897B",
+    "color2": "#00695C",
+    "artists": ["Lindsey Stirling", "David Garrett", "L. Subramaniam", "Ganesh and Kumaresh", "Joshua Bell"],
+    "queries": ["violin instrumental", "carnatic violin classical"]
+  },
+  {
+    "id": "dholak",
+    "name": "Dholak",
+    "color1": "#FF6F3C",
+    "color2": "#E64A19",
+    "artists": [],
+    "queries": ["dholak beats", "dholak instrumental", "dholak folk"]
+  },
+  {
+    "id": "drums",
+    "name": "Drums",
+    "color1": "#5C6BC0",
+    "color2": "#3949AB",
+    "artists": ["Sivamani", "Buddy Rich", "Neil Peart", "Travis Barker"],
+    "queries": ["drum solo instrumental", "drums rhythm beats"]
+  },
+  {
+    "id": "veena",
+    "name": "Veena",
+    "color1": "#D4A017",
+    "color2": "#B8860B",
+    "artists": ["Jayanthi Kumaresh", "Emani Sankara Sastry", "Rajesh Vaidhya", "Vishwa Mohan Bhatt"],
+    "queries": ["veena instrumental classical", "mohan veena classical raga"]
+  },
+  {
+    "id": "synth",
+    "name": "Synth",
+    "color1": "#AB47BC",
+    "color2": "#8E24AA",
+    "artists": ["Jean-Michel Jarre", "Vangelis", "Kraftwerk", "Tycho"],
+    "queries": ["synthesizer instrumental", "synth ambient soundscape"]
+  },
+  {
+    "id": "santoor",
+    "name": "Santoor",
+    "color1": "#26A69A",
+    "color2": "#00897B",
+    "artists": ["Shivkumar Sharma", "Rahul Sharma", "Tarun Bhattacharya", "Abhay Rustum Sopori"],
+    "queries": ["santoor instrumental", "santoor classical raga"]
+  },
+  {
+    "id": "bass",
+    "name": "Bass Guitar",
+    "color1": "#EC407A",
+    "color2": "#D81B60",
+    "artists": ["Flea", "Marcus Miller", "Victor Wooten", "Jaco Pastorius", "Thundercat"],
+    "queries": ["bass guitar solo", "slap bass instrumental"]
+  },
+  {
+    "id": "shehnai",
+    "name": "Shehnai",
+    "color1": "#29B6F6",
+    "color2": "#0288D1",
+    "artists": ["Bismillah Khan", "Ali Ahmad Hussain Khan", "Daya Shankar"],
+    "queries": ["shehnai classical", "shehnai instrumental wedding"]
+  },
+  {
+    "id": "turntable",
+    "name": "DJ Turntable",
+    "color1": "#EF5350",
+    "color2": "#D32F2F",
+    "artists": ["DJ Shadow", "DJ Qbert", "Mixmaster Mike", "DJ Premier"],
+    "queries": ["turntablism", "DJ scratch"]
+  },
+  {
+    "id": "sarod",
+    "name": "Sarod",
+    "color1": "#7E57C2",
+    "color2": "#5E35B1",
+    "artists": ["Amjad Ali Khan", "Ali Akbar Khan", "Amaan Ali Bangash", "Ayaan Ali Bangash", "Buddhadev Dasgupta"],
+    "queries": ["sarod instrumental classical", "sarod raga classical"]
+  },
+  {
+    "id": "ukulele",
+    "name": "Ukulele",
+    "color1": "#FB8C00",
+    "color2": "#EF6C00",
+    "artists": ["Jake Shimabukuro", "Israel Kamakawiwo'ole"],
+    "queries": ["ukulele instrumental", "ukulele cover"]
+  },
+  {
+    "id": "tanpura",
+    "name": "Tanpura",
+    "color1": "#43A047",
+    "color2": "#2E7D32",
+    "artists": [],
+    "queries": ["tanpura drone", "tanpura sa pa", "tanpura meditation"]
+  }
+]

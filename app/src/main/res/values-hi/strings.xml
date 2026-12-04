@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">Sargam</string>
+    <string name="app_name_hindi">सरगम</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_explore">एक्सप्लोर</string>
+    <string name="nav_library">लाइब्रेरी</string>
+    <string name="nav_search">खोजें</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">सुप्रभात</string>
+    <string name="greeting_afternoon">नमस्कार</string>
+    <string name="greeting_evening">शुभ संध्या</string>
+    <string name="greeting_night">शुभ रात्रि</string>
+    <string name="greeting_morning_named">सुप्रभात, %1$s</string>
+    <string name="greeting_afternoon_named">नमस्कार, %1$s</string>
+    <string name="greeting_evening_named">शुभ संध्या, %1$s</string>
+    <string name="greeting_night_named">शुभ रात्रि, %1$s</string>
+    <string name="home_hi_there">नमस्ते</string>
+    <string name="home_hi_named">नमस्ते, %1$s</string>
+
+    <!-- Home Sections -->
+    <string name="home_top_picks">आपके लिए शीर्ष चयन</string>
+    <string name="home_resume_title">जारी रखें</string>
+    <string name="home_resume_subtitle">जहाँ छोड़ा था वहीं से सुनें</string>
+    <string name="home_quick_picks">त्वरित पसंद</string>
+    <string name="home_listen_again">दोबारा सुनें</string>
+    <string name="home_daily_discover">दैनिक खोज</string>
+    <string name="home_new_singles">नए सिंगल्स</string>
+    <string name="home_new_albums">नए एल्बम</string>
+    <string name="home_top_artists">शीर्ष कलाकार</string>
+    <string name="home_find_instrument">अपना वाद्य चुनें</string>
+    <string name="home_find_instrument_sub">भारतीय शास्त्रीय और आधुनिक</string>
+    <string name="home_top_charts">शीर्ष चार्ट्स</string>
+    <string name="home_made_for_you">आपके लिए तैयार</string>
+    <string name="home_because_you_listened">%1$s के जैसे और गाने</string>
+    <string name="home_your_artists">आपके कलाकार</string>
+    <string name="home_trending">%1$s में लोकप्रिय</string>
+    <string name="home_see_all">सभी देखें</string>
+    <string name="home_retry">पुनः प्रयास करें</string>
+    <string name="home_failed_to_load">लोड करने में विफल</string>
+    <string name="home_playing_instrument">%1$s बज रहा है...</string>
+    <string name="home_updated">अपडेट किया गया</string>
+    <string name="home_couldnt_refresh">रिफ्रेश नहीं हो सका</string>
+    <string name="home_edit_name_title">हम आपको क्या कहें?</string>
+    <string name="home_save">सहेजें</string>
+    <string name="home_cancel">रद्द करें</string>
+
+    <!-- Search -->
+    <string name="search_hint">गाने, कलाकार, एल्बम खोजें</string>
+    <string name="search_recent">हाल की खोजें</string>
+    <string name="search_clear_all">सभी साफ़ करें</string>
+    <string name="search_empty">कोई परिणाम नहीं मिला</string>
+
+    <!-- Library -->
+    <string name="library_title">लाइब्रेरी</string>
+    <string name="library_filter_playlists">प्लेलिस्ट</string>
+    <string name="library_filter_liked">पसंद किए गए गाने</string>
+    <string name="library_filter_albums">एल्बम</string>
+    <string name="library_filter_artists">कलाकार</string>
+    <string name="library_filter_history">इतिहास</string>
+    <string name="library_empty_title">आपकी लाइब्रेरी खाली है</string>
+    <string name="library_empty_desc">अपने पसंद किए गानों में जोड़ें, प्लेलिस्ट बनाएं, या स्थानीय संगीत फ़ोल्डर स्कैन करें।</string>
+    <string name="library_scan_again">फिर से स्कैन करें</string>
+    <string name="library_choose_folder">संगीत फ़ोल्डर चुनें</string>
+
+    <!-- Player -->
+    <string name="player_now_playing">अब बज रहा है</string>
+    <string name="player_playing_next">आगे बजने वाला</string>
+    <string name="player_queue">कतार</string>
+    <string name="player_lyrics">बोल</string>
+    <string name="player_lyrics_by">LRCLIB द्वारा बोल</string>
+    <string name="player_romanize">रोमन लिपि</string>
+    <string name="player_translate">अनुवाद</string>
+    <string name="player_auto_play">ऑटो-प्ले</string>
+    <string name="player_similar_music">मिलता-जुलता संगीत, आगे बजने के लिए चुना गया</string>
+    <string name="player_sleep_timer">स्लीप टाइमर</string>
+    <string name="player_speed">गति</string>
+    <string name="player_save">सहेजें</string>
+    <string name="player_clear">साफ़ करें</string>
+
+    <!-- Settings Categories -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_profile">प्रोफ़ाइल</string>
+    <string name="settings_profile_summary">आपका नाम</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_summary">ऐप की भाषा, संगीत भाषाएँ</string>
+    <string name="settings_playback">प्लेबैक</string>
+    <string name="settings_playback_summary">क्रॉसफ़ेड, गैपलेस, सामान्यीकरण, सन्नाटा छोड़ें</string>
+    <string name="settings_audio_quality">ऑडियो गुणवत्ता</string>
+    <string name="settings_audio_quality_summary">वाई-फ़ाई और मोबाइल डेटा स्ट्रीमिंग गुणवत्ता</string>
+    <string name="settings_appearance">स्वरूप</string>
+    <string name="settings_appearance_summary">थीम, ग्लास ब्लर, सजावट</string>
+    <string name="settings_storage">मेमोरी और स्टोरेज</string>
+    <string name="settings_storage_summary">कैश सीमा और कैश साफ़ करें</string>
+    <string name="settings_data">आपका डेटा</string>
+    <string name="settings_data_summary">बैकअप, निर्यात और आयात</string>
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="settings_about_summary">वर्शन, डेवलपर, लाइसेंस</string>
+
+    <!-- Settings Details -->
+    <string name="settings_name_prompt">हम आपको क्या कहें?</string>
+    <string name="settings_app_language">ऐप की भाषा</string>
+    <string name="settings_music_languages">संगीत की भाषाएँ</string>
+    <string name="settings_crossfade">क्रॉसफ़ेड</string>
+    <string name="settings_gapless">निरंतर प्लेबैक (गैपलेस)</string>
+    <string name="settings_normalize_vol">आवाज़ सामान्य करें</string>
+    <string name="settings_skip_silence">सन्नाटा छोड़ें</string>
+    <string name="settings_wifi_quality">वाई-फ़ाई पर गुणवत्ता</string>
+    <string name="settings_mobile_quality">मोबाइल डेटा पर गुणवत्ता</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_reduce_anim">ऐनिमेशन कम करें</string>
+    <string name="settings_reduce_blur">डाइनैमिक ब्लर कम करें</string>
+    <string name="settings_liquid_glass">लिक्विड ग्लास</string>
+    <string name="settings_fullscreen_cover">पूर्ण-स्क्रीन कवर आर्ट</string>
+    <string name="settings_mesh_gradient">मेश ग्रेडिएंट</string>
+    <string name="settings_animated_cover">ऐनिमेटेड कवर आर्ट</string>
+    <string name="settings_instrument_decoration">वाद्य यंत्र सजावट</string>
+    <string name="settings_instrument_decoration_sub">नाउ प्लेइंग में गाने के शीर्षक के ऊपर सूक्ष्म श्वेत रेखा चित्र दिखाएं</string>
+    <string name="settings_song_cache_limit">गानों की कैश सीमा</string>
+    <string name="settings_clear_song_cache">गानों का कैश साफ़ करें</string>
+    <string name="settings_clear_image_cache">चित्रों का कैश साफ़ करें</string>
+    <string name="settings_clear_metadata_cache">मेटाडेटा कैश साफ़ करें</string>
+    <string name="settings_export_json">JSON के रूप में डेटा निर्यात करें</string>
+    <string name="settings_import_json">JSON से डेटा आयात करें</string>
+    <string name="settings_developed_by">कृष गुप्ता द्वारा विकसित</string>
+    <string name="settings_credits">आभार</string>
+    <string name="settings_license">लाइसेंस</string>
+    <string name="settings_developer_section">डेवलपर विकल्प</string>
+    <string name="settings_share_log">डीबग लॉग साझा करें</string>
+    <string name="settings_clear_log">लॉग साफ़ करें</string>
+    <string name="settings_test_playback">प्लेबैक परीक्षण करें</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">पीछे जाएँ</string>
+    <string name="action_close">बंद करें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="action_continue">आगे बढ़ें</string>
+    <string name="action_skip">छोड़ें</string>
+    <string name="action_done">हो गया</string>
+</resources>

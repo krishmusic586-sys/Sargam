@@ -1,0 +1,14 @@
+# Location of the Android SDK. This is only used by Gradle.
+# For Windows, escape backslashes: C:\\Android\\Sdk
+sdk.dir=C:\\Android\\Sdk
+
+# Optional API Keys for enhanced metadata
+# Last.fm API Key (obtain free key at https://www.last.fm/api/account/create)
+LASTFM_API_KEY=
+
+# TheAudioDB API Key (test key is 2, or obtain free supporter key at https://www.theaudiodb.com)
+THEAUDIODB_API_KEY=
+
+# MusicBrainz Contact Information (Email or URL required by MusicBrainz API terms of service)
+# Example: MUSICBRAINZ_CONTACT=yourname@example.com or MUSICBRAINZ_CONTACT=https://github.com/yourusername/sargam
+MUSICBRAINZ_CONTACT=
