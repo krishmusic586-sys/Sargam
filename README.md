@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="docs/logo.png" alt="Sargam logo" width="96" />
 
@@ -8,10 +8,10 @@
 
 A free, open-source YouTube Music client for Android with a warm glass design, synced lyrics, offline downloads, and optional YouTube Music account sync.
 
-![Release](https://img.shields.io/badge/release-v0.1.0--beta-C8553D)
-![License](https://img.shields.io/badge/license-GPL--3.0-7C3418)
-![Android](https://img.shields.io/badge/Android-11%2B-3B1D3A)
-![Status](https://img.shields.io/badge/status-beta-B8622A)
+[![Release](https://img.shields.io/badge/release-v0.1.0--beta-C8553D)](https://github.com/krishmusic586-sys/Sargam/releases)
+[![License](https://img.shields.io/badge/license-GPL--3.0-7C3418)](https://github.com/krishmusic586-sys/Sargam/blob/main/LICENSE)
+[![Android](https://img.shields.io/badge/Android-11%2B-3B1D3A)](https://github.com/krishmusic586-sys/Sargam/releases)
+[![Status](https://img.shields.io/badge/status-beta-B8622A)](https://github.com/krishmusic586-sys/Sargam/issues)
 
 <img src="docs/hero.png" alt="Sargam hero preview" width="100%" />
 
@@ -27,7 +27,7 @@ Android 11 or newer. Allow installs from this source when asked.
 
 | File | SHA-256 | VirusTotal |
 | :--- | :--- | :--- |
-| `Sargam-v0.1.0-beta.apk` | `7472232b186bd8f59892c6e83879cb613c9a4e5512221e8cd650179649064e79` | [VirusTotal scan](https://www.virustotal.com/gui/file/7472232b186bd8f59892c6e83879cb613c9a4e5512221e8cd650179649064e79?nocache=1) |
+| `Sargam-v0.1.0-beta.apk` | `7472232b186bd8f59892c6e83879cb613c9a4e5512221e8cd650179649064e79` | [VirusTotal scan](https://www.virustotal.com/gui/file/7472232b186bd8f59892c6e83879cb613c9a4e5512221e8cd650179649064e79) |
 
 ## What's inside
 
@@ -42,29 +42,17 @@ Android 11 or newer. Allow installs from this source when asked.
 
 ---
 
-## Opening
+## Screenshots
 
-<img src="docs/opening.png" alt="Sargam opening and sign-in" width="100%" />
-
-## Home and Explore
-
-<img src="docs/home.png" alt="Sargam Home, Mixes, Explore, and Light theme" width="100%" />
-
-## Instruments
+<img src="docs/home.png" alt="Sargam Home, Mixes, Explore and Light theme" width="100%" />
 
 <img src="docs/instruments.png" alt="Find your instrument" width="100%" />
 
-## Library and Search
+<img src="docs/library-search.png" alt="Search, Library and Artist pages" width="100%" />
 
-<img src="docs/library-search.png" alt="Search, Library, and Artist pages" width="100%" />
+<img src="docs/player.png" alt="Now Playing, Lyrics, Queue and Card layout" width="100%" />
 
-## Now Playing, Lyrics, and Queue
-
-<img src="docs/player.png" alt="Now Playing, Lyrics, Queue, and Card layout" width="100%" />
-
-## Appearance and Settings
-
-<img src="docs/customize.png" alt="Appearance, Settings, and Light theme" width="100%" />
+<img src="docs/customize.png" alt="Appearance, Settings and Light theme" width="100%" />
 
 ---
 
@@ -72,9 +60,10 @@ Android 11 or newer. Allow installs from this source when asked.
 
 - Song start can be slow sometimes
 - The wrong song can play right after launch for a few minutes
+- A new playlist may not open after songs are added
 - Downloads wait for Wi-Fi by default
 - Artist and album pages can differ from YouTube Music
-- Please report bugs in Issues with your phone model and Android version
+- Please report bugs in [Issues](https://github.com/krishmusic586-sys/Sargam/issues) with your phone model and Android version
 
 ## Install
 
@@ -88,7 +77,7 @@ Sargam has **no ads** and **no analytics**. Everything stays on your device. If 
 
 ## Contributing
 
-Issues and pull requests are welcome. All contributions must follow the terms of the [GPL-3.0](LICENSE) license.
+Issues and pull requests are welcome. All contributions must follow the terms of the [GPL-3.0](https://github.com/krishmusic586-sys/Sargam/blob/main/LICENSE) license.
 
 ## Credits
 
@@ -96,9 +85,13 @@ Built with open-source libraries including [NewPipeExtractor](https://github.com
 
 ## Support
 
-<img src="docs/support.png" alt="Support Sargam" width="100%" />
+Sargam is free and has no ads. If you like it, a star or a share helps, and any support, even a small amount, means a lot.
 
-Sargam is a solo project by a student developer. If you like it, a star or a share helps, and any support, even a small amount, means a lot.
+<div align="center">
+
+<img src="docs/support_qr.png" alt="Scan this QR with any UPI app to support Sargam" width="320" />
+
+</div>
 
 ## Disclaimer and legal notice
 
@@ -106,8 +99,11 @@ Sargam is an independent, open-source project. It is not affiliated with, endors
 
 ## License
 
-Licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE).
+Licensed under the [GNU General Public License v3.0 (GPL-3.0)](https://github.com/krishmusic586-sys/Sargam/blob/main/LICENSE).
 
+---
+
+Developed by **Krish Gupta**
 ---
 
 Developed by **Krish Gupta**
